@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <title>APEX Bug Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">A</div>
+        <div>
+          <h1>APEX <span>LAB</span></h1>
+          <small>LOCAL TEST ENVIRONMENT</small>
+        </div>
+      </div>
+      <span class="status">● SYSTEM READY</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">ANDROID TOOLKIT / V1.0</div>
+      <h2>Explore the<br><span>Unknown.</span></h2>
+      <p>Local testing laboratory for message formats,
+         interface behavior, and performance.</p>
+      <div class="hero-stats">
+        <div><strong id="total">25</strong><small>MODULES</small></div>
+        <div><strong id="runs">0</strong><small>TESTS RUN</small></div>
+        <div><strong>LOCAL</strong><small>ENVIRONMENT</small></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">MODULE CENTER</div>
+          <h3>Test Modules</h3>
+        </div>
+        <span class="counter" id="count">25 MODULES</span>
+      </div>
+
+      <input id="search" class="search"
+             placeholder="Search modules..." autocomplete="off">
+
+      <div id="modules" class="modules"></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">MESSAGE TOOL</div>
+          <h3>WhatsApp Composer</h3>
+        </div>
+      </div>
+      <p class="muted">Buat pesan biasa dan buka percakapan WhatsApp.
+         Pesan hanya dikirim setelah kamu menekan tombol kirim
+         di WhatsApp.</p>
+
+      <label for="phone">Nomor tujuan (kode negara)</label>
+      <input id="phone" class="search"
+             inputmode="numeric" placeholder="628123456789">
+
+      <label for="message">Pesan</label>
+      <textarea id="message" class="search"
+                rows="4" placeholder="Tulis pesan..."></textarea>
+
+      <button id="openWA" class="primary">
+        OPEN WHATSAPP ↗
+      </button>
+    </section>
+
+    <section class="panel">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">ACTIVITY STREAM</div>
+          <h3>Test Console</h3>
+        </div>
+        <button id="clear" class="secondary">CLEAR</button>
+      </div>
+      <div id="console" class="console">
+        <div class="log">[SYSTEM] APEX LAB initialized.</div>
+        <div class="log">[READY] Waiting for local test.</div>
+      </div>
+    </section>
+
+    <footer>APEX LAB · BUILT FOR LOCAL TESTING</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
